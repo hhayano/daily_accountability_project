@@ -41,7 +41,7 @@
     "moduleDetection": "force",
     "skipLibCheck": true,
 
-    "emitDeclarationOnly": true,
-    "allowImportingTsExtensions": true,
+    "rootDir": ".",
+    "outDir": "./dist",
   }
 }

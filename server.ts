@@ -1,5 +1,5 @@
 import * as http from 'node:http';
-import addEntry from "./diaryService.ts";
+import addEntry from "./diaryService.js";
 
 const hostname = '127.0.0.1';
 const port = 3000;
